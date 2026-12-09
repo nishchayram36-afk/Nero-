@@ -1,0 +1,6 @@
+{
+  "name": "StarPop Tic-Tac-Toe",
+  "description": "A playful, gamified Tic-Tac-Toe arcade game for kids with an interactive animated SVG playground, three friendly robot levels, star rewards, and synthesized Web Audio sound effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
